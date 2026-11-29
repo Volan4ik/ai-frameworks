@@ -1,0 +1,20 @@
+{
+  "classification": {
+    "metric": "f1",
+    "best_cv_score": 0.723501,
+    "best_params": {
+      "n_neighbors": 31,
+      "p": 1,
+      "weights": "uniform"
+    }
+  },
+  "regression": {
+    "metric": "mae",
+    "best_cv_score": 841.15814,
+    "best_params": {
+      "n_neighbors": 15,
+      "p": 1,
+      "weights": "distance"
+    }
+  }
+}

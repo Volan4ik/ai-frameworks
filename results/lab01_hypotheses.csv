@@ -1,0 +1,5 @@
+lab,task,hypothesis,metric,baseline_cv,alternative_cv,improvement,supported,evidence
+1,classification,Агрегат RISK_EVENTS улучшает представление страхового риска,f1,0.700302,0.699863,-0.000439,False,Сравнение одинакового KNN до и после добавления признака на 5 CV-фолдах
+1,classification,"Подбор k, весов и метрики расстояния повышает F1",f1,0.699863,0.723501,0.023638,True,Лучший результат GridSearchCV против KNN по умолчанию на тех же признаках
+1,regression,Возраст автомобиля и пробег в год снижают MAE,mae,849.951725,878.744527,-28.792801,False,Сравнение одинакового KNN до и после feature engineering на 5 CV-фолдах
+1,regression,"Подбор k, весов и метрики расстояния снижает MAE",mae,878.744527,841.15814,37.586387,True,Лучший результат GridSearchCV против KNN по умолчанию на тех же признаках

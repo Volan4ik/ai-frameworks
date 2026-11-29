@@ -1,0 +1,6 @@
+lab,task,hypothesis,metric,baseline_cv,alternative_cv,improvement,supported,evidence
+4,classification,Агрегат RISK_EVENTS повышает F1 леса,f1,0.751697,0.749917,-0.00178,False,"Одинаковый случайный лес на исходных и расширенных признаках, 5 CV-фолдов"
+4,classification,Балансировка классов повышает F1 леса,f1,0.75992,0.768094,0.008174,True,Лучшие кандидаты RandomizedSearchCV без балансировки и с class_weight='balanced'
+4,classification,Подбор структуры ансамбля повышает F1,f1,0.749917,0.768094,0.018177,True,Лучший RandomizedSearchCV против базового леса на тех же признаках
+4,regression,Возраст автомобиля и пробег в год снижают MAE леса,mae,788.09547,790.322906,-2.227436,False,"Одинаковый случайный лес на исходных и расширенных признаках, 5 CV-фолдов"
+4,regression,Подбор структуры ансамбля снижает MAE,mae,790.322906,775.581786,14.74112,True,Лучший RandomizedSearchCV против базового леса на тех же признаках

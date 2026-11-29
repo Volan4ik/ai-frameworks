@@ -1,0 +1,9 @@
+lab,algorithm,task,implementation,variant,accuracy,f1,recall,roc_auc,mae,rmse,r2
+1,KNN,classification,sklearn,baseline,0.802,0.680645,0.673046,0.851977,,,
+1,KNN,classification,sklearn,improved,0.825,0.711697,0.688995,0.88389,,,
+1,KNN,classification,custom,baseline,0.8015,0.67958,0.671451,0.851976,,,
+1,KNN,classification,custom,improved,0.825,0.711697,0.688995,0.883883,,,
+1,KNN,regression,sklearn,baseline,,,,,834.909941,1294.500779,0.960623
+1,KNN,regression,sklearn,improved,,,,,837.193016,1273.02598,0.961919
+1,KNN,regression,custom,baseline,,,,,834.503116,1294.286433,0.960636
+1,KNN,regression,custom,improved,,,,,837.170449,1273.023072,0.961919

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+
+# Raw datasets are downloaded by scripts/download_data.py.
+data/raw/*.csv
+data/raw/*.zip
+
+# Generated image artifacts.
+results/*.png
+

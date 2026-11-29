@@ -1,0 +1,6 @@
+lab,task,hypothesis,metric,baseline_cv,alternative_cv,improvement,supported,evidence
+2,classification,Агрегат RISK_EVENTS повышает F1 логистической регрессии,f1,0.761178,0.760881,-0.000296,False,"Одинаковая логистическая регрессия на исходных и расширенных признаках, 5 CV-фолдов"
+2,classification,Балансировка классов повышает F1,f1,0.761945,0.772179,0.010234,True,Лучшие CV-кандидаты GridSearchCV отдельно без балансировки и с class_weight='balanced'
+2,classification,Подбор L2-регуляризации и весов классов повышает F1,f1,0.760881,0.772179,0.011298,True,Лучший GridSearchCV против параметров по умолчанию на тех же признаках
+2,regression,Возраст автомобиля и пробег в год снижают MAE линейной модели,mae,1081.043921,1080.709516,0.334406,True,"LinearRegression на исходных и расширенных признаках, 5 CV-фолдов"
+2,regression,L2-регуляризация Ridge снижает MAE,mae,1080.709516,1080.715921,-0.006406,False,Лучший Ridge из GridSearchCV против LinearRegression на тех же признаках

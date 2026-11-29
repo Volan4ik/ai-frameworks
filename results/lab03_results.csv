@@ -1,0 +1,9 @@
+lab,algorithm,task,implementation,variant,accuracy,f1,recall,roc_auc,mae,rmse,r2
+3,Decision tree,classification,sklearn,baseline,0.8025,0.681708,0.674641,0.8045,,,
+3,Decision tree,classification,sklearn,improved,0.819,0.74507,0.8437,0.885449,,,
+3,Decision tree,classification,custom,baseline,0.8015,0.679062,0.669856,0.804442,,,
+3,Decision tree,classification,custom,improved,0.819,0.74507,0.8437,0.885449,,,
+3,Decision tree,regression,sklearn,baseline,,,,,907.112141,1429.470096,0.951984
+3,Decision tree,regression,sklearn,improved,,,,,870.664836,1315.355233,0.959344
+3,Decision tree,regression,custom,baseline,,,,,896.140932,1335.807028,0.95807
+3,Decision tree,regression,custom,improved,,,,,867.896104,1306.412284,0.959895

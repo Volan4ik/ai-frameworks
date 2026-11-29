@@ -1,0 +1,9 @@
+lab,algorithm,task,implementation,variant,accuracy,f1,recall,roc_auc,mae,rmse,r2
+5,Gradient boosting,classification,sklearn,baseline,0.8395,0.736237,0.714514,0.910413,,,
+5,Gradient boosting,classification,sklearn,improved,0.842,0.743922,0.732057,0.914758,,,
+5,Gradient boosting,classification,custom,baseline,0.7975,0.65995,0.626794,0.86516,,,
+5,Gradient boosting,classification,custom,improved,0.815,0.693201,0.666667,0.890577,,,
+5,Gradient boosting,regression,sklearn,baseline,,,,,1197.890114,1707.242606,0.93151
+5,Gradient boosting,regression,sklearn,improved,,,,,1009.22862,1513.983199,0.946138
+5,Gradient boosting,regression,custom,baseline,,,,,1194.126238,1707.559367,0.931485
+5,Gradient boosting,regression,custom,improved,,,,,984.068177,1403.315221,0.953725

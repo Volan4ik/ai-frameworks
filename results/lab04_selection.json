@@ -1,0 +1,23 @@
+{
+  "classification": {
+    "metric": "f1",
+    "best_cv_score": 0.768094,
+    "best_params": {
+      "n_estimators": 30,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt",
+      "max_depth": 8,
+      "class_weight": "balanced"
+    }
+  },
+  "regression": {
+    "metric": "mae",
+    "best_cv_score": 775.581786,
+    "best_params": {
+      "n_estimators": 50,
+      "min_samples_leaf": 1,
+      "max_features": 0.7,
+      "max_depth": 12
+    }
+  }
+}

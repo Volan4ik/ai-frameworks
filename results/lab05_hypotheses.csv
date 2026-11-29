@@ -1,0 +1,5 @@
+lab,task,hypothesis,metric,baseline_cv,alternative_cv,improvement,supported,evidence
+5,classification,Агрегат RISK_EVENTS повышает F1 бустинга,f1,0.744537,0.746168,0.001631,True,"Одинаковый бустинг на исходных и расширенных признаках, 5 CV-фолдов"
+5,classification,"Подбор learning rate, глубины, числа деревьев и subsample повышает F1",f1,0.746168,0.756729,0.010561,True,Лучший RandomizedSearchCV против базового бустинга на тех же признаках
+5,regression,Возраст автомобиля и пробег в год снижают MAE бустинга,mae,1155.352386,1153.936883,1.415503,True,"Одинаковый бустинг на исходных и расширенных признаках, 5 CV-фолдов"
+5,regression,Huber loss и подбор параметров снижают MAE,mae,1153.936883,974.804296,179.132587,True,Лучший Huber RandomizedSearchCV против базового squared-error бустинга

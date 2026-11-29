@@ -1,0 +1,17 @@
+{
+  "classification": {
+    "metric": "f1",
+    "best_cv_score": 0.772179,
+    "best_params": {
+      "C": 1.0,
+      "class_weight": "balanced"
+    }
+  },
+  "regression": {
+    "metric": "mae",
+    "best_cv_score": 1080.715921,
+    "best_params": {
+      "alpha": 0.01
+    }
+  }
+}

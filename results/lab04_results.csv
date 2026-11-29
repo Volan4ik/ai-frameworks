@@ -1,0 +1,9 @@
+lab,algorithm,task,implementation,variant,accuracy,f1,recall,roc_auc,mae,rmse,r2
+4,Random forest,classification,sklearn,baseline,0.832,0.732057,0.732057,0.903069,,,
+4,Random forest,classification,sklearn,improved,0.827,0.756681,0.858054,0.901441,,,
+4,Random forest,classification,custom,baseline,0.833,0.735759,0.741627,0.901361,,,
+4,Random forest,classification,custom,improved,0.827,0.752857,0.84051,0.900253,,,
+4,Random forest,regression,sklearn,baseline,,,,,778.871873,1173.245654,0.967654
+4,Random forest,regression,sklearn,improved,,,,,769.046722,1151.39339,0.968848
+4,Random forest,regression,custom,baseline,,,,,775.370255,1156.62355,0.968564
+4,Random forest,regression,custom,improved,,,,,769.916306,1153.703465,0.968723

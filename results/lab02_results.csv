@@ -1,0 +1,9 @@
+lab,algorithm,task,implementation,variant,accuracy,f1,recall,roc_auc,mae,rmse,r2
+2,Logistic regression,classification,sklearn,baseline,0.8475,0.75502,0.749601,0.915493,,,
+2,Logistic regression,classification,sklearn,improved,0.834,0.770718,0.889952,0.915566,,,
+2,Logistic regression,classification,custom,baseline,0.842,0.742251,0.725678,0.908989,,,
+2,Logistic regression,classification,custom,improved,0.827,0.759722,0.872408,0.910315,,,
+2,Linear regression,regression,sklearn,baseline,,,,,1128.195951,1768.284259,0.926525
+2,Linear regression,regression,sklearn,improved,,,,,1128.327746,1763.973618,0.926883
+2,Linear regression,regression,custom,baseline,,,,,1128.195951,1768.284259,0.926525
+2,Linear regression,regression,custom,improved,,,,,1128.327746,1763.973618,0.926883
